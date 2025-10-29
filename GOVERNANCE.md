@@ -47,7 +47,7 @@ This document describes the governance model of the Magic Castle project with th
 
 ### Current Roster
 
-- Maxime Boissonneault (@[mboisson](https://github.com/mboisson))
+- Maxime Boissonneault ([@mboisson](https://github.com/mboisson))
 - Alan O'Cais ([@ocaisa](https://github.com/ocaisa))
 - Pierre-Olivier Quirion ([@poquirion](https://github.com/poquirion))
 
