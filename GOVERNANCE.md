@@ -5,7 +5,6 @@ This document describes the governance model of the Magic Castle project with th
 - Project Leads: form the Technical Steering Committee of the Magic Castle project
 - Subproject maintainers: are responsible for specific Magic Castle subprojects
 - Collaborators: irregular contributors to the Magic Castle project
-- Former Members: former notable contributors and project leads
 
 ## Project Leads
 
@@ -51,7 +50,4 @@ This document describes the governance model of the Magic Castle project with th
 - Maxime Boissonneault (@[mboisson](https://github.com/mboisson))
 - Alan O'Cais ([@ocaisa](https://github.com/ocaisa))
 - Pierre-Olivier Quirion ([@poquirion](https://github.com/poquirion))
-
-## Former Members
-
 
