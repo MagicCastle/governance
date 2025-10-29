@@ -15,7 +15,7 @@ This document describes the governance model of the Magic Castle project with th
 - Assume subproject maintainer's responsabilities of orphan subprojects
 
 ### Current Roster
-- Félix-Antoine Fortin (@cmd-ntrf)
+- Félix-Antoine Fortin ([@cmd-ntrf](https://github.com/cmd-ntrf))
 
 ## Subproject Maintainers
 
@@ -26,8 +26,18 @@ This document describes the governance model of the Magic Castle project with th
 
 ### Current Roster
 
-- [MC-Hub](https://github.com/computeCanada/mc-hub): Étienne Dubeau (@etienned)
+- [MC-Hub](https://github.com/computeCanada/mc-hub): Étienne Dubeau ([@etienned](https://github.com/etiennedub))
 
+### Vacant positions
+
+- Magic Castle AWS maintainer
+- Magic Castle Azure maintainer
+- Magic Castle Google maintainer
+- Magic Castle Incus maintainer
+- Magic Castle OpenStack maintainer
+- Magic Castle OVH maintainer
+- Puppet Magic Castle
+- Magic Castle Terraform Cloud Autoscaler
 
 ## Collaborators
 
